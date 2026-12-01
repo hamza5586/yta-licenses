@@ -1,7 +1,7 @@
 {
  "payload": {
-  "seq": 16,
-  "ts": 1796102564,
+  "seq": 17,
+  "ts": 1796102732,
   "revoked": [
    1,
    2,
@@ -9,11 +9,11 @@
    5
   ],
   "latest": {
-   "version": "v1.0.9",
+   "version": "1.0.9",
    "url": "https://github.com/hamza5586/yta-licenses/releases/download/v1.0.9/YT_Automater_By_Hamza_Setup.exe",
    "sha256": "22e53e11e6506e2edee3c72dc24f5d9387ad2d2383f2f3171c7624f8c5cf2a80",
    "size": 114735893,
-   "notes": ""
+   "notes": "Update: faster clip download check, images move out of Downloads, voice cleaning, fixes"
   },
   "patch": {
    "base": "1.0.8",
@@ -24,5 +24,5 @@
    "url": "https://raw.githubusercontent.com/hamza5586/yta-licenses/main/patches/yta_patch_1.0.8_r1.zip"
   }
  },
- "sig": "JAoY+Tronu+1NKuNn2eh8OUO49i6LEeKbSgLm7gMPBqpsG9ekQ7ZVPKXZbtP99+lSK8GIpVVGRHTRvbujON/DQ=="
+ "sig": "2GF3MiTlnjQLYveiol85ViPpxsgEzWc7BkDFhDOX2hyKwJkTWynVnL0zCVO2fHMfE6jhT9Y/oAaXcdQgH7wZCQ=="
 }
