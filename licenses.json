@@ -1,7 +1,7 @@
 {
  "payload": {
-  "seq": 14,
-  "ts": 1795859233,
+  "seq": 15,
+  "ts": 1796102288,
   "revoked": [
    1,
    2,
@@ -9,11 +9,11 @@
    5
   ],
   "latest": {
-   "version": "v1.0.8",
-   "url": "https://github.com/hamza5586/yta-licenses/releases/download/v1.0.8/YT_Automater_By_Hamza_Setup.exe",
-   "sha256": "b28dacd4f801ad06d2d7e608981caae5701200fe4c44d98ec9cb327faca0e1aa",
-   "size": 114681020,
-   "notes": "update"
+   "version": "v1.0.9",
+   "url": "https://github.com/hamza5586/<releases-repo>/releases/download/v1.0.9/YT_Automater_By_Hamza_Setup.exe",
+   "sha256": "22e53e11e6506e2edee3c72dc24f5d9387ad2d2383f2f3171c7624f8c5cf2a80",
+   "size": 114735893,
+   "notes": ""
   },
   "patch": {
    "base": "1.0.8",
@@ -24,5 +24,5 @@
    "url": "https://raw.githubusercontent.com/hamza5586/yta-licenses/main/patches/yta_patch_1.0.8_r1.zip"
   }
  },
- "sig": "baWO5QroFba3MQsgVRzFIs17UVTeiu6q0Vt4Q4E2ifd8UVM/TY2GPYQN//LXyzazywithdHOyMbfrtrcbuxTCQ=="
+ "sig": "tIOoajTDY+10OIESk7vxNyZqM8FrDfh2Gs82NTUrrQPs4DaSPpyyCJ7gyvYKD81vfmhdh0dmLSQx2n3v9hM3BQ=="
 }
